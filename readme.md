@@ -100,7 +100,7 @@ Note: `.venv` is a local virtual environment and should not be committed to Git.
 ### Step 1 – Clone Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/yusep29/ai-reading-pdf
 cd ai-reading-pdf
 ```
 
